@@ -1,0 +1,16 @@
+#include <stdio.h>
+void factorial(int n)
+{
+  int i, ans=1;
+    for(i=1; i<=n; i++){
+        ans*=i;
+    }
+    printf("%d",ans);
+}
+int main()
+{
+    int num;
+    scanf ("%d", &num);
+    factorial(num);
+    return 0;
+}

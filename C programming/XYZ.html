@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+    <style>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: white;
+    color: black;
+}
+
+header {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 15px;
+}
+
+nav {
+    background-color: #dddddd;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:focus, input:focus, select:focus,
+textarea:focus, button:focus {
+    outline: 2px solid blue;
+}
+
+main {
+    margin: 20px;
+}
+
+section, article {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+img {
+    width: 100%;
+    max-width: 400px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 12px;
+    padding: 8px 15px;
+}
+
+footer {
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 10px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background: white;
+    padding: 10px;
+}
+</style>
+
+</head>
+<body>
+     <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <header>
+        <h1>ABC College of Engineering</h1>
+        <p>Welcome to Our Student Portal</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#registration">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Welcome Students</h2>
+            <p>
+                Welcome to ABC College of Engineering.
+                Our college provides quality education
+                and opportunities for students.
+            </p>
+
+            <img src="https://www.chitkara.edu.in/blogs/reasons-why-chitkara-university-is-the-best-university-in-north-india/"
+                 alt="College campus building">
+        </section>
+
+        <article id="about">
+            <h2>About Our College</h2>
+            <p>
+                ABC College of Engineering focuses on
+                academic excellence, practical learning
+                and overall student development.
+            </p>
+        </article>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose Course</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="ECE">Electronics Engineering</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          rows="4"></textarea>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.edu</p>
+            <p>Phone: 0000012345</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College of Engineering</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+
+    
+</body>
+</html>
